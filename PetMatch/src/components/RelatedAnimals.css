@@ -1,0 +1,105 @@
+/* Estilos del componente RelatedAnimals */
+
+.related-animals {
+  margin-top: 3rem;
+  padding: 2rem 0;
+  border-top: 2px solid #e9ecef;
+}
+
+.related-animals h2 {
+  font-size: 1.8rem;
+  color: #2d3748;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* Grid de 3 columnas para las tarjetas relacionadas */
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Tarjeta individual de animal relacionado */
+.related-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto hover: elevar la tarjeta */
+.related-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Efecto focus para accesibilidad de teclado */
+.related-card:focus {
+  outline: 3px solid #28a745;
+  outline-offset: 2px;
+}
+
+/* Contenedor de la imagen */
+.related-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  background-color: #f8f9fa;
+}
+
+.related-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* Efecto zoom en la imagen al hacer hover */
+.related-card:hover .related-image img {
+  transform: scale(1.1);
+}
+
+/* Información de la mascota */
+.related-info {
+  padding: 1rem;
+}
+
+.related-info h3 {
+  font-size: 1.25rem;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+}
+
+.related-description {
+  font-size: 0.9rem;
+  color: #718096;
+  margin-bottom: 0.75rem;
+  /* Limitar a 2 líneas con ellipsis */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.related-price {
+  color: #28a745;
+  font-size: 1rem;
+  display: block;
+}
+
+/* Responsivo: 1 columna en móviles */
+@media (max-width: 768px) {
+  .related-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .related-animals h2 {
+    font-size: 1.5rem;
+  }
+}

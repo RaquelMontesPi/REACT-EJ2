@@ -1,0 +1,229 @@
+.my-adoptions-container {
+  width: 100%;
+  min-height: 70vh;
+}
+
+.my-adoptions-header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #63fffa 0%, #6bb6ff 100%);
+  color: white;
+  margin-bottom: 40px;
+}
+
+.my-adoptions-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.my-adoptions-header p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.adoptions-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  padding: 20px;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.empty-icon {
+  font-size: 5rem;
+  display: block;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.empty-state h2 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.empty-state p {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.explore-btn {
+  display: inline-block;
+  padding: 15px 40px;
+  background: #63fffa;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.explore-btn:hover {
+  background: #4de6e1;
+  transform: translateY(-3px);
+}
+
+/* Adoptions List */
+.adoptions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.adoption-item {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: grid;
+  grid-template-columns: 150px 1fr auto;
+  gap: 25px;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.adoption-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.adoption-image img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.adoption-info {
+  flex: 1;
+}
+
+.adoption-info h3 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.adoption-description {
+  color: #666;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.adoption-price {
+  color: #63fffa;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+
+.adoption-date {
+  color: #999;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.adoption-status {
+  display: inline-block;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 6px 15px;
+  background: #fff3cd;
+  color: #856404;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.adoption-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.view-detail-btn,
+.cancel-btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.view-detail-btn {
+  background: #63fffa;
+  color: white;
+  display: block;
+}
+
+.view-detail-btn:hover {
+  background: #4de6e1;
+  transform: translateY(-2px);
+}
+
+.cancel-btn {
+  background: #f0f0f0;
+  color: #666;
+}
+
+.cancel-btn:hover {
+  background: #ffebee;
+  color: #c62828;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .adoption-item {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .adoption-image {
+    margin: 0 auto;
+  }
+
+  .adoption-actions {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .my-adoptions-header h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .adoption-image img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .adoption-info h3 {
+    font-size: 1.5rem;
+  }
+
+  .adoption-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+}

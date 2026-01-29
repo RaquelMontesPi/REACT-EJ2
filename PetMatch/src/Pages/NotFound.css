@@ -1,0 +1,74 @@
+.notfound-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  padding: 40px 20px;
+}
+
+.notfound-content {
+  text-align: center;
+  background: white;
+  padding: 60px 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+}
+
+.notfound-title {
+  font-size: 8rem;
+  font-weight: bold;
+  color: #63fffa;
+  margin: 0;
+  line-height: 1;
+}
+
+.notfound-emoji {
+  font-size: 4rem;
+  margin: 20px 0;
+}
+
+.notfound-content h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.notfound-message {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.notfound-btn {
+  display: inline-block;
+  padding: 15px 40px;
+  background: #63fffa;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.notfound-btn:hover {
+  background: #4de6e1;
+  transform: translateY(-3px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .notfound-title {
+    font-size: 5rem;
+  }
+
+  .notfound-content {
+    padding: 40px 30px;
+  }
+
+  .notfound-content h2 {
+    font-size: 1.5rem;
+  }
+}
